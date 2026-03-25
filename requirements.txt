@@ -1,0 +1,6 @@
+fastmcp
+akshare
+pandas
+requests
+python-dotenv
+numpy
